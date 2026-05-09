@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:images.unsplash.com)",
+      "WebFetch(domain:i.pravatar.cc)",
+      "PowerShell(Invoke-Item \".\\\\index.html\")"
+    ]
+  }
+}
